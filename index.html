@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SUNASHOP</title>
+    <meta name="description" content="SUNASHOPのオンラインストアへようこそ。使って便利。見てほっとする。気づけば、いつもの暮らしが少しやさしくなっている。がんばりすぎない毎日に、そっと寄り添う雑貨たちです。">
+    <!-- リセットCSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/destyle.css@4.0.1/destyle.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <!-- 自分のスタイルシート -->
+    <link rel="stylesheet" href="style.css">
+    <!-- 3日目追加 スマホ用CSS -->
+    <link rel="stylesheet" href="sp.css" media="screen and (max-width: 767px)">
+    <!-- AOS CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+
+<body>
+    <!-- インフォメーションブロック -->
+    <div id="information" class="information">
+        <a class="information-text" href="#">3000円以上のお買い物で配送料が無料</a>
+        <img id="close" class="close-icon" src="img/icon/close-icon.svg" alt="クローズアイコン">
+    </div>
+
+    <!-- ヘッダーブロック -->
+    <header id="header" class="header">
+        <div class="header-inner">
+            <img class="menu-icon" src="img/icon/menu-icon.svg" alt="メニューアイコン">
+            <h1 class="site-title">SUNASHOP</h1>
+            <nav class="header-nav">
+                <ul class="nav-contents">
+                    <li><a href="#"><img class="user-icon" src="img/icon/user-icon.svg" alt="ユーザーアイコン"></a></li>
+                    <li><a href="#"><img class="cart-icon" src="img/icon/cart-icon.svg" alt="カートアイコン"></a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- main:WEBページの主要コンテンツ -->
+    <main class="main-contents">
+        <!-- ヒーローブロック -->
+        <div class="hero">
+            <img class="hero-img" src="img/main-visual.jpg" alt="カットされたパイナップルと瓶の写真">
+        </div>
+
+        <!-- プロダクトセクション -->
+        <section class="section section-product">
+            <div class="contents-area">
+                <h2 class="section-head">Product</h2>
+                <div class="switch-menu">
+                    <button class="btn-rounded active" data-target="recommend">おすすめ</button>
+                    <button class="btn-rounded" data-target="gift">ギフト</button>
+                    <button class="btn-rounded" data-target="kitchen">キッチン</button>
+                    <button class="btn-rounded" data-target="interior">インテリア</button>
+                </div>
+                <div id="recommend" class="product-contents" data-aos="fade-up" data-aos-duration="1000">
+                    <div class="product">
+                        <a class="product-link" href="#">
+                            <img class="product-img" src="img/product/product1.jpg" alt="サングラスの写真">
+                            <h3 class="product-name">サングラス</h3>
+                            <p class="product-price">¥3,300</p>
+                        </a>
+                    </div>
+                    <div class="product">
+                        <a class="product-link" href="#">
+                            <img class="product-img" src="img/product/product2.jpg" alt="ボールペンの写真">
+                            <h3 class="product-name">ボールペン</h3>
+                            <p class="product-price">¥1,650</p>
+                        </a>
+                    </div>
+                    <div class="product">
+                        <a class="product-link" href="#">
+                            <img class="product-img" src="img/product/product3.jpg" alt="壁掛け時計の写真">
+                            <h3 class="product-name">壁掛け時計</h3>
+                            <p class="product-price">¥4,400</p>
+                        </a>
+                    </div>
+                    <div class="product">
+                        <a class="product-link" href="#">
+                            <img class="product-img" src="img/product/product4.jpg" alt="イヤホンの写真">
+                            <h3 class="product-name">イヤホン</h3>
+                            <p class="product-price">¥6,600</p>
+                        </a>
+                    </div>
+                    <div class="product">
+                        <a class="product-link" href="#">
+                            <img class="product-img" src="img/product/product1.jpg" alt="サングラスの写真">
+                            <h3 class="product-name">サングラス</h3>
+                            <p class="product-price">¥3,300</p>
+                        </a>
+                    </div>
+                    <div class="product">
+                        <a class="product-link" href="#">
+                            <img class="product-img" src="img/product/product2.jpg" alt="ボールペンの写真">
+                            <h3 class="product-name">ボールペン</h3>
+                            <p class="product-price">¥1,650</p>
+                        </a>
+                    </div>
+                    <div class="product">
+                        <a class="product-link" href="#">
+                            <img class="product-img" src="img/product/product3.jpg" alt="壁掛け時計の写真">
+                            <h3 class="product-name">壁掛け時計</h3>
+                            <p class="product-price">¥4,400</p>
+                        </a>
+                    </div>
+                    <div class="product">
+                        <a class="product-link" href="#">
+                            <img class="product-img" src="img/product/product4.jpg" alt="イヤホンの写真">
+                            <h3 class="product-name">イヤホン</h3>
+                            <p class="product-price">¥6,600</p>
+                        </a>
+                    </div>
+                </div>
+                <div id="gift" class="product-contents display-off">
+                    <div class="product">
+                        <a class="product-link" href="#">
+                            <img class="product-img" src="img/gift/gift1.jpg" alt="">
+                            <h3 class="product-name">ディフューザー</h3>
+                            <p class="product-price">¥3,300</p>
+                        </a>
+                    </div>
+                    <div class="product">
+                        <a class="product-link" href="#">
+                            <img class="product-img" src="img/gift/gift2.jpg" alt="">
+                            <h3 class="product-name">ボディケア</h3>
+                            <p class="product-price">¥4,400</p>
+                        </a>
+                    </div>
+                    <div class="product">
+                        <a class="product-link" href="#">
+                            <img class="product-img" src="img/gift/gift3.jpg" alt="">
+                            <h3 class="product-name">タオル</h3>
+                            <p class="product-price">¥2,200</p>
+                        </a>
+                    </div>
+                    <div class="product">
+                        <a class="product-link" href="#">
+                            <img class="product-img" src="img/gift/gift4.jpg" alt="">
+                            <h3 class="product-name">香水</h3>
+                            <p class="product-price">¥5,500</p>
+                        </a>
+                    </div>
+                </div>
+                <div id="kitchen" class="product-contents display-off">
+                    <div class="product">
+                        <a class="product-link" href="#">
+                            <img class="product-img" src="img/kitchen/kitchen1.jpg" alt="">
+                            <h3 class="product-name">お皿</h3>
+                            <p class="product-price">¥3,300</p>
+                        </a>
+                    </div>
+                    <div class="product">
+                        <a class="product-link" href="#">
+                            <img class="product-img" src="img/kitchen/kitchen2.jpg" alt="">
+                            <h3 class="product-name">コーヒーカップ</h3>
+                            <p class="product-price">¥1,100</p>
+                        </a>
+                    </div>
+                    <div class="product">
+                        <a class="product-link" href="#">
+                            <img class="product-img" src="img/kitchen/kitchen3.jpg" alt="">
+                            <h3 class="product-name">カトラリー</h3>
+                            <p class="product-price">¥3,300</p>
+                        </a>
+                    </div>
+                    <div class="product">
+                        <a class="product-link" href="#">
+                            <img class="product-img" src="img/kitchen/kitchen4.jpg" alt="">
+                            <h3 class="product-name">ロックグラス</h3>
+                            <p class="product-price">¥4,400</p>
+                        </a>
+                    </div>
+                </div>
+                <div id="interior" class="product-contents display-off">
+                    <div class="product">
+                        <a class="product-link" href="#">
+                            <img class="product-img" src="img/interior/interior1.jpg" alt="">
+                            <h3 class="product-name">椅子</h3>
+                            <p class="product-price">¥11,000</p>
+                        </a>
+                    </div>
+                    <div class="product">
+                        <a class="product-link" href="#">
+                            <img class="product-img" src="img/interior/interior2.jpg" alt="">
+                            <h3 class="product-name">椅子（2人用）</h3>
+                            <p class="product-price">¥22,000</p>
+                        </a>
+                    </div>
+                    <div class="product">
+                        <a class="product-link" href="#">
+                            <img class="product-img" src="img/interior/interior3.jpg" alt="">
+                            <h3 class="product-name">ソファ</h3>
+                            <p class="product-price">¥88,000</p>
+                        </a>
+                    </div>
+                    <div class="product">
+                        <a class="product-link" href="#">
+                            <img class="product-img" src="img/interior/interior4.jpg" alt="">
+                            <h3 class="product-name">テーブル</h3>
+                            <p class="product-price">¥22,000</p>
+                        </a>
+                    </div>
+                </div>
+                <a class="btn" href="#">すべての商品はこちら</a>
+            </div>
+        </section>
+        <!-- 1日目はここまで -->
+
+        <!-- 2日目 -->
+        <!-- アバウトセクション -->
+        <section class="section about">
+            <div class="contents-area">
+                <h2 class="section-head">About</h2>
+                <div class="about-contents">
+                    <h3 class="overlay-text">SUNASHOP</h3>
+                    <img class="about-img" src="img/about.jpg" alt="黄色い時計の写真" data-aos="fade-right" data-aos-duration="1000">
+                    <div class="about-shop" data-aos="fade-up" data-aos-duration="2000">
+                        <h3 class="about-shop-head">毎日が、ちょっとラクになる。</h3>
+                        <p class="about-shop-text">忙しい毎日の中で、<br>「これがあるだけで助かる」<br class="pc-none">「なんだか気持ちが軽くなる」<br>そんな雑貨を集めました。<br><br>使って便利。見てほっとする。<br>気づけば、いつもの暮らしが<br class="pc-none">少しやさしくなっている。<br><br>がんばりすぎない毎日に、<br>そっと寄り添う雑貨たちです。<br><br>自分用にも、 <br class="pc-none">大切な人へのちょっとした贈り物にも。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ニュースセクション -->
+        <section class="section news">
+            <div class="contents-area">
+                <h2 class="section-head">News</h2>
+                <div class="news-contents" data-aos="fade-up" data-aos-duration="1000">
+                    <div class="news-post">
+                        <a class="news-link" href="#">
+                            <img class="news-img" src="img/news/news1.jpg" alt="黄色い背景にヘッドホンの写真">
+                            <p class="news-date">2025.12.22</p>
+                            <h3 class="news-title">WEBコーディングブートキャンプ開催</h3>
+                            <p class="more-link">Read more <img class="right-icon" src="img/icon/right-icon.svg" alt="右向きのアイコン"></p>
+                        </a>
+                    </div>
+                    <div class="news-post">
+                        <a class="news-link" href="#">
+                            <img class="news-img" src="img/news/news2.jpg" alt="黄色い背景に檸檬の写真">
+                            <p class="news-date">2025.12.22</p>
+                            <h3 class="news-title">WEBコーディングブートキャンプ開催</h3>
+                            <p class="more-link">Read more <img class="right-icon" src="img/icon/right-icon.svg" alt="右向きのアイコン"></p>
+                        </a>
+                    </div>
+                    <div class="news-post">
+                        <a class="news-link" href="#">
+                            <img class="news-img" src="img/news/news3.jpg" alt="黄色い背景にバナナの写真">
+                            <p class="news-date">2025.12.22</p>
+                            <h3 class="news-title">WEBコーディングブートキャンプ開催</h3>
+                            <p class="more-link">Read more <img class="right-icon" src="img/icon/right-icon.svg" alt="右向きのアイコン"></p>
+                        </a>
+                    </div>
+                    <div class="news-post">
+                        <a class="news-link" href="#">
+                            <img class="news-img" src="img/news/news4.jpg" alt="黄色い背景にカメラの写真">
+                            <p class="news-date">2025.12.22</p>
+                            <h3 class="news-title">WEBコーディングブートキャンプ開催</h3>
+                            <p class="more-link">Read more <img class="right-icon" src="img/icon/right-icon.svg" alt="右向きのアイコン"></p>
+                        </a>
+                    </div>
+                </div>
+                <a class="btn" href="#">すべてのニュースはこちら</a>
+            </div>
+        </section>
+
+        <!-- CTAセクション -->
+        <section class="section cta">
+            <div class="contents-area">
+                <div class="cta-contents">
+                    <div class="cta-card">
+                        <a class="cta-link" href="#">
+                            <div class="cta-label">
+                                <img class="cta-icon" src="img/icon/mail-icon-yellow.svg" alt="メールアイコン">
+                                <h4 class="cta-title">メールマガジン</h4>
+                            </div>
+                            <p class="cta-text">新商品の情報や入荷情報をお届けします</p>
+                        </a>
+                    </div>
+                    <div class="cta-card">
+                        <a class="cta-link" href="#">
+                            <div class="cta-label">
+                                <img class="cta-icon" src="img/icon/user-icon-yellow.svg" alt="ユーザーアイコン">
+                                <h4 class="cta-title">SUNASHOP CLUB</h4>
+                            </div>
+                            <p class="cta-text">会員様限定の様々な特典をご用意しております</p>
+                        </a>
+                    </div>
+                    <div class="cta-card">
+                        <a class="cta-link" href="#">
+                            <div class="cta-label">
+                                <img class="cta-icon" src="img/icon/instagram-icon-yellow.svg" alt="インスタグラムアイコン">
+                                <h4 class="cta-title">公式Instagram</h4>
+                            </div>
+                            <p class="cta-text">SUNASHOPの公式Instagram</p>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- フッターブロック -->
+    <footer class="footer">
+        <div class="footer-inner">
+            <nav class="footer-nav">
+                <ul class="footer-nav-contents">
+                    <li class="footer-nav-list"><a href="#">会社概要</a></li>
+                    <li class="footer-nav-list"><a href="#">採用情報</a></li>
+                    <li class="footer-nav-list"><a href="#">特定商取引法に基づく表記</a></li>
+                    <li class="footer-nav-list"><a href="#">プライバシーポリシー</a></li>
+                    <li class="footer-nav-list"><a href="#">利用規約</a></li>
+                </ul>
+            </nav>
+            <div class="footer-bottom-contents">
+                <div class="copyright">
+                    <p class="copyright-title">SUNASHOP</p>
+                    <small class="copyright-text">©︎SUNASHOP All rights reserved</small>
+                </div>
+                <div class="footer-link">
+                    <a href="#"><img class="footer-icon" src="img/icon/mail-icon-solid.svg" alt="メールアイコン"></a>
+                    <a href="#"><img class="footer-icon" src="img/icon/user-icon-solid.svg" alt="ユーザーアイコン"></a>
+                    <a href="#"><img class="footer-icon" src="img/icon/instagram-icon-solid.svg" alt="インスタグラムアイコン"></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- 2日目はここまで -->
+    <!-- AOS JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script> 
+    <!-- jQuery -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
